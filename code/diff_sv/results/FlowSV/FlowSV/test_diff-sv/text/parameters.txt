@@ -1,0 +1,583 @@
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 16
+usable_gpu: 0
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 80
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7f763331cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0']
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 3770093
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 16
+usable_gpu: 0
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 160
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7fe1ad51cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0']
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 80
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7fe3af51cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 256
+batch_size: 80
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7fdeb831cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 64
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7f575a51cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 40
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7f87dad1cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 80
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7f903dd1cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 80
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7f4656f1cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
+project: FlowSV
+name: test_diff-sv
+tags: ['FlowSV']
+description: train and test diff-sv
+used_gpu: HPC:1
+path_logging: results
+wandb_group: None
+wandb_entity: None
+path_vox1_train: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/train
+path_vox1_test: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/test
+path_vox1_trials: /home/jovyan/Diffusion_SE/KKH/VoxCeleb1/trials.txt
+path_musan: /home/jovyan/Diffusion_SE/KKH/musan
+path_nonspeech: /home/jovyan/Diffusion_SE/KKH/Nonspeech
+path_rir: /home/jovyan/Diffusion_SE/KKH/rirs_noises/simulated_rirs/
+path_voices_dev: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev
+path_voices_dev_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Development_Data/Speaker_Recognition/sid_dev_lists_and_keys/dev-trial-keys.lst
+path_voices_eval: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/Speaker_Recognition/sid_eval/
+path_voices_eval_trials: /home/jovyan/Diffusion_SE/KKH/VOiCES_Box_unzip/VOiCES_challenge_2019_post-eval-release/VOiCES_challenge_2019_eval.SID.trial-keys.lst
+num_workers: 8
+usable_gpu: 0,1
+tqdm_ncols: 90
+path_scripts: /home/jovyan/Diffusion_SE/KKH/FlowSV/code/diff_sv
+epoch: 320
+batch_size: 80
+number_iteration_for_log: 20
+rand_seed: 777
+flag_reproduciable: False
+amsgrad: True
+lr_start: 1e-07
+lr_end: 1e-07
+number_cycle: 40
+warmup_number_cycle: 1
+T_mult: 1.5
+eta_max: 0.01
+gamma: 0.5
+weigth_decay: 0.0001
+classification_loss: aam_softmax
+first_kernel_size: 7
+first_stride_size: (2, 1)
+first_padding_size: 3
+l_channel: [16, 32, 64, 128]
+l_num_convblocks: [3, 4, 6, 3]
+code_dim: 128
+stride: [1, 2, 2, 1]
+winlen: 400
+winstep: 160
+train_frame: 198
+nfft: 512
+samplerate: 16000
+nfilts: 80
+premphasis: 0.97
+f_min: 20
+f_max: 7600
+winfunc: <built-in method hamming_window of type object at 0x7f2e51b1cec0>
+DA_p: 1
+test_frame: 998
+num_seg: 4
+gpu_ids: ['0', '1']
+world_size: 2
+process_id: 0
+flag_parent: True
+rank: 0
+device: cuda:0
+num_speaker: 1211
+model_num_param: 2665981
