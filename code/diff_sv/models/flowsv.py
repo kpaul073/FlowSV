@@ -108,13 +108,13 @@ class FlowSV(BaseModule):
                 ref_x = ref_x - torch.mean(ref_x, dim=-1, keepdim=True)
 
             # x_hat = self.enhancer(org_x)
-            # prior_loss = F.mse_loss(ref_x, x_hat)
+            prior_loss = F.mse_loss(ref_x, x_hat)
             
 
 
 
-            # z0_hat, cfm_loss = self.denoiser(x_hat, ref_x)
-            z0_hat, cfm_loss = self.denoiser(org_x, ref_x)
+            z0_hat, cfm_loss = self.denoiser(x_hat, ref_x)
+            # z0_hat, cfm_loss = self.denoiser(org_x, ref_x)
             
 
             z0_hat = z0_hat.detach()
@@ -125,12 +125,12 @@ class FlowSV(BaseModule):
                 x = x - torch.mean(x, dim=-1, keepdim=True)
                 org_x = x
 
-            # x_hat = self.enhancer(org_x)
-            # z0_hat = self.denoiser(x_hat, is_inference=True)
-            z0_hat = self.denoiser(org_x, is_inference=True)
+            x_hat = self.enhancer(org_x)
+            z0_hat = self.denoiser(x_hat, is_inference=True)
+            # z0_hat = self.denoiser(org_x, is_inference=True)
 
-        # x = torch.stack([org_x, x_hat, z0_hat], 1)
-        x = torch.stack([org_x, z0_hat], 1)
+        x = torch.stack([org_x, x_hat, z0_hat], 1)
+        # x = torch.stack([org_x, z0_hat], 1)
         # x = torch.stack([org_x], 1)
         
 
@@ -156,8 +156,8 @@ class FlowSV(BaseModule):
 
         
         if is_train:
-            # return code, prior_loss, cfm_loss
-            return code, cfm_loss
+            return code, prior_loss, cfm_loss
+            # return code, cfm_loss
             # return code
         else:
             return code
